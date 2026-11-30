@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="font-mono text-xs uppercase tracking-widest">
           <p className="text-ink-soft mb-3">Product</p>
           <ul className="space-y-2">
-            <li><Link href="/#platform">Platform</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/demo">Request a demo</Link></li>
+            <li><Link href="/#platform">Platform</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Get started</Link></li>
           </ul>
         </div>
         <div className="font-mono text-xs uppercase tracking-widest">
