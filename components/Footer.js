@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="font-mono text-xs uppercase tracking-widest">
           <p className="text-ink-soft mb-3">Product</p>
           <ul className="space-y-2">
-            <li><Link href="/#platform">Platform</Link></li><li><Link href="/solutions">Solutions</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Get started</Link></li>
+            <li><Link href="/#platform">Platform</Link></li><li><Link href="/solutions">Solutions</Link></li><li><Link href="/industries">Industries</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Get started</Link></li>
           </ul>
         </div>
         <div className="font-mono text-xs uppercase tracking-widest">
@@ -37,7 +37,7 @@ export default function Footer() {
         <div className="font-mono text-xs uppercase tracking-widest">
           <p className="text-ink-soft mb-3">Legal</p>
           <ul className="space-y-2">
-            <li><a href="https://cred.selko360.com/privacy">Privacy policy</a></li>
+            <li><Link href="/security">Security</Link></li><li><a href="https://cred.selko360.com/privacy">Privacy policy</a></li>
             <li><a href="https://cred.selko360.com/terms">Terms of service</a></li>
             <li><a href="https://cred.selko360.com/privacy#deletion">Data deletion</a></li>
           </ul>
