@@ -1,27 +1,4 @@
-import { IBM_Plex_Serif, IBM_Plex_Sans, IBM_Plex_Mono } from 'next/font/google';
 import './globals.css';
-
-const plexSerif = IBM_Plex_Serif({
-  subsets: ['latin'],
-  variable: '--font-plex-serif',
-  style: ['normal', 'italic'],
-  weight: ['400', '500', '600'],
-  display: 'swap',
-});
-
-const plexSans = IBM_Plex_Sans({
-  subsets: ['latin'],
-  variable: '--font-plex-sans',
-  weight: ['400', '500', '600'],
-  display: 'swap',
-});
-
-const plexMono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  variable: '--font-plex-mono',
-  weight: ['400', '500'],
-  display: 'swap',
-});
 
 const SITE_URL = 'https://selko360.com';
 
@@ -68,7 +45,7 @@ const orgSchema = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${plexSerif.variable} ${plexSans.variable} ${plexMono.variable}`}>
+    <html lang="en" style={{"--font-plex-sans":"system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif","--font-plex-serif":"Georgia, serif","--font-plex-mono":"ui-monospace, Consolas, monospace"}}>
       <body className="font-body antialiased">
         <script
           type="application/ld+json"
