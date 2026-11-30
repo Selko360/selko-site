@@ -4,7 +4,7 @@ import Image from 'next/image';
 export default function Footer() {
   return (
     <footer className="border-t border-line mt-32">
-      <div className="max-w-content mx-auto px-6 py-14 grid gap-10 md:grid-cols-3">
+      <div className="max-w-content mx-auto px-6 py-14 grid gap-10 md:grid-cols-4">
         <div>
           <Image
             src="/logo-primary.png"
@@ -14,13 +14,13 @@ export default function Footer() {
             className="h-12 w-auto mb-3"
           />
           <p className="text-sm text-ink-soft max-w-xs">
-            Built by employers. Designed for real-world workforce management and compliance.
+            Built by employers in Tulsa, Oklahoma. Serving organizations nationwide.
           </p>
         </div>
         <div className="font-mono text-xs uppercase tracking-widest">
           <p className="text-ink-soft mb-3">Product</p>
           <ul className="space-y-2">
-            <li><Link href="/#platform">Platform</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Get started</Link></li>
+            <li><Link href="/#platform">Platform</Link></li><li><Link href="/solutions">Solutions</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Get started</Link></li>
           </ul>
         </div>
         <div className="font-mono text-xs uppercase tracking-widest">
@@ -32,6 +32,14 @@ export default function Footer() {
                 info@selko360.com
               </a>
             </li>
+          </ul>
+        </div>
+        <div className="font-mono text-xs uppercase tracking-widest">
+          <p className="text-ink-soft mb-3">Legal</p>
+          <ul className="space-y-2">
+            <li><a href="https://cred.selko360.com/privacy">Privacy policy</a></li>
+            <li><a href="https://cred.selko360.com/terms">Terms of service</a></li>
+            <li><a href="https://cred.selko360.com/privacy#deletion">Data deletion</a></li>
           </ul>
         </div>
       </div>
