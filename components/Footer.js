@@ -14,15 +14,13 @@ export default function Footer() {
             className="h-12 w-auto mb-3"
           />
           <p className="text-sm text-ink-soft max-w-xs">
-            Built inside a working home health agency, not a boardroom.
-            Selko Cred started it — more modules on the way as the need
-            shows up.
+            Built by employers. Designed for real-world workforce management and compliance.
           </p>
         </div>
         <div className="font-mono text-xs uppercase tracking-widest">
           <p className="text-ink-soft mb-3">Product</p>
           <ul className="space-y-2">
-            <li><Link href="/demo" className="hover:text-gold">Cred</Link></li>
+            <li><Link href="/#platform">Platform</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/demo">Request a demo</Link></li>
           </ul>
         </div>
         <div className="font-mono text-xs uppercase tracking-widest">
@@ -38,7 +36,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="max-w-content mx-auto px-6 pb-10 text-xs text-ink-soft/70 font-mono">
-        © {new Date().getFullYear()} Selko. A product of Metro Mobile Health Care.
+        © {new Date().getFullYear()} Selko, LLC.
       </div>
     </footer>
   );
