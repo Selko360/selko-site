@@ -1,0 +1,2 @@
+Employee reference,Site,Role,Credential,Issuing authority,Issue date,Expiration date,Verification status,Reviewer,Reminder date,Notes
+EXAMPLE-001,Central,Example role,Example certificate,Example issuer,2026-01-01,2027-01-01,Pending review,,2026-12-01,Delete example before use

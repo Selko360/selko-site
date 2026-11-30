@@ -1,0 +1,5 @@
+Employee reference,Site,Role,Task,Owner,Due date,Status,Completion date,Notes
+EXAMPLE-001,Central,Example role,Review role-specific documentation,HR,,Not started,,Delete example before use
+EXAMPLE-001,Central,Example role,Assign applicable policies,HR,,Not started,,
+EXAMPLE-001,Central,Example role,Verify required credentials,Reviewer,,Not started,,
+EXAMPLE-001,Central,Example role,Confirm authorized system access,Administrator,,Not started,,
