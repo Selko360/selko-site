@@ -28,11 +28,11 @@ const SITE_URL = 'https://selko360.com';
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Selko Cred — Credential Tracking for Home Health',
+    default: 'Selko360 — Workforce Management & Compliance',
     template: '%s | Selko',
   },
   description:
-    'Selko Cred is home health credential tracking and verification software, built inside a working therapy agency. License tracking, document verification, OIG exclusion monitoring, and payer credentialing — one record per company.',
+    'Selko360 brings employee credential tracking, document management and continuing education together in a growing workforce management platform.',
   keywords: [
     'home health credentialing software',
     'PT license tracking software',
@@ -41,19 +41,19 @@ export const metadata = {
     'OIG exclusion monitoring software',
   ],
   openGraph: {
-    title: 'Selko Cred — Credential Tracking for Home Health',
+    title: 'Selko360 — Workforce Management & Compliance',
     description:
-      'Built inside a working home health agency. License tracking, document verification, OIG exclusion monitoring, and payer credentialing.',
+      'Built by employers to simplify workforce documentation, credential tracking and continuing education.',
     url: SITE_URL,
-    siteName: 'Selko',
+    siteName: 'Selko360',
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Selko Cred — Credential Tracking for Home Health',
+    title: 'Selko360 — Workforce Management & Compliance',
     description:
-      'Built inside a working home health agency. License tracking, document verification, OIG exclusion monitoring, and payer credentialing.',
+      'Built by employers to simplify workforce documentation, credential tracking and continuing education.',
   },
   alternates: {
     canonical: SITE_URL,
@@ -63,10 +63,10 @@ export const metadata = {
 const orgSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Selko',
+  name: 'Selko, LLC',
   url: SITE_URL,
   description:
-    'Selko Cred builds credential tracking and verification software for home health agencies.',
+    'Selko, LLC develops workforce management and credential tracking software.',
   brand: {
     '@type': 'Brand',
     name: 'Selko',
