@@ -92,3 +92,13 @@ header { position:sticky; top:0; z-index:40; box-shadow:0 1px 8px #14233d08; }
 .modern-home section[id] { scroll-margin-top:110px; }
 @media(min-width:1024px){.modern-home > section:first-child{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;}}
 @media(max-width:540px){.modern-home > section:first-child{padding-block:56px;} .preview-shell{grid-template-columns:1fr;} .preview-shell aside{display:none;} .product-preview > div:first-child span{float:none;display:block;} }
+
+.launch-home > section:first-child { display:flex; flex-direction:column; gap:42px; text-align:center; padding-top:76px; padding-bottom:52px; background:#f1f7fc; }
+.launch-home > section:first-child > div { max-width:790px; margin:auto; }
+.launch-home h1 { font-size:clamp(2.8rem,6vw,5.5rem); line-height:1.03; letter-spacing:-.055em; }
+.launch-accent { color:#087f83; display:block; }
+.launch-home > section:first-child .product-preview { width:min(100%,1000px); margin:auto; text-align:left; border-radius:14px; }
+.launch-benefits { text-align:center; border-bottom:1px solid #e2e8f0; }
+.launch-home #platform > div > h2,.launch-home #platform > div > p { text-align:center; }
+.launch-home #platform > div { padding-block:84px; }
+.launch-home #solutions { padding-block:80px; }
