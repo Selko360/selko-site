@@ -1,0 +1,9 @@
+import {notFound} from 'next/navigation';
+import Link from 'next/link';
+import Nav from '@/components/Nav';
+import Footer from '@/components/Footer';
+import {solutions} from '@/lib/solution-pages';
+export const dynamicParams=false;
+export function generateStaticParams(){return solutions.map(([slug])=>({slug}));}
+export function generateMetadata({params}){const p=solutions.find(x=>x[0]===params.slug);if(!p)return {};const url='/solutions/'+p[0];return {title:p[1],description:p[3],alternates:{canonical:url},openGraph:{title:p[1]+' | Selko360',description:p[3],url}};}
+export default function Solution({params}){const p=solutions.find(x=>x[0]===params.slug);if(!p)notFound();return <><Nav/><main className="max-w-content mx-auto px-6 py-16"><Link href="/solutions" className="text-ink-soft text-sm">All solutions</Link><section className="max-w-3xl py-10"><p className="text-sm uppercase tracking-widest text-ink-soft">{p[1]}</p><h1 className="font-display text-4xl md:text-5xl mt-4">{p[2]}</h1><p className="text-lg text-ink-soft mt-5">{p[3]}</p><Link href="/subscribe" className="inline-block bg-ink text-white rounded-md px-6 py-3 mt-7">Get started</Link></section><section className="border-y border-line py-10"><h2 className="font-display text-3xl">How Selko helps</h2><div className="grid md:grid-cols-3 gap-5 mt-6">{p.slice(4).map(t=><div key={t} className="border border-line rounded-lg p-5">{t}</div>)}</div><p className="text-ink-soft mt-6">Selko helps employers organize and monitor documentation. Employers remain responsible for determining applicable requirements and verifying compliance.</p></section><section className="py-10"><h2 className="font-display text-3xl">Related solutions</h2><div className="grid sm:grid-cols-2 gap-4 mt-6">{solutions.filter(x=>x!==p).map(x=><Link className="underline" key={x[0]} href={'/solutions/'+x[0]}>{x[1]}</Link>)}</div></section></main><Footer/></>}
