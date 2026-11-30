@@ -28,20 +28,14 @@ const SITE_URL = 'https://selko360.com';
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Selko360 — Workforce Management & Compliance',
+    default: 'Employee Expiration & Compliance Tracking Software | Selko360',
     template: '%s | Selko',
   },
   description:
-    'Selko360 brings employee credential tracking, document management and continuing education together in a growing workforce management platform.',
-  keywords: [
-    'home health credentialing software',
-    'PT license tracking software',
-    'OT credentialing software',
-    'home health staff document management',
-    'OIG exclusion monitoring software',
-  ],
+    'Track employee licenses, certifications, documents and renewal deadlines with Selko360. Automated reminders, continuing education tracking and free admin-only accounts.',
+  
   openGraph: {
-    title: 'Selko360 — Workforce Management & Compliance',
+    title: 'Employee Expiration & Compliance Tracking Software | Selko360',
     description:
       'Built by employers to simplify workforce documentation, credential tracking and continuing education.',
     url: SITE_URL,
@@ -51,13 +45,11 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Selko360 — Workforce Management & Compliance',
+    title: 'Employee Expiration & Compliance Tracking Software | Selko360',
     description:
       'Built by employers to simplify workforce documentation, credential tracking and continuing education.',
   },
-  alternates: {
-    canonical: SITE_URL,
-  },
+
 };
 
 const orgSchema = {
