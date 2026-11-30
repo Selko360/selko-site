@@ -16,7 +16,7 @@ const roster = [
     name: 'Cred',
     desc: 'License and credential tracking, document verification, OIG exclusion monitoring, and payer credentialing forms.',
     status: 'Live',
-    href: '/demo',
+    href: '/subscribe',
   },
 ];
 
@@ -47,7 +47,7 @@ export default function HealthcarePage() {
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
-                href="/demo"
+                href="/subscribe"
                 className="font-mono text-xs uppercase tracking-widest bg-ink text-paper rounded-full px-6 py-3 hover:bg-teal transition-colors inline-block"
               >
                 See Cred
@@ -280,7 +280,7 @@ export default function HealthcarePage() {
               </p>
               <div className="mt-8">
                 <Link
-                  href="/demo"
+                  href="/subscribe"
                   className="font-mono text-xs uppercase tracking-widest bg-gold text-ink rounded-full px-6 py-3 hover:bg-teal-l hover:text-ink transition-colors inline-block"
                 >
                   Explore Cred
