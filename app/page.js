@@ -1,129 +1,15 @@
+'use client';
+import {useState} from 'react';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
-import Stamp from '@/components/Stamp';
 import Link from 'next/link';
-
-const paths = [
-  {
-    name: 'Healthcare & Therapy Staffing',
-    desc: 'Selko Cred, built for home health and outpatient therapy — license tracking, OIG exclusion monitoring, and payer credentialing forms.',
-    href: '/healthcare',
-  },
-  {
-    name: 'Other Regulated Industries',
-    desc: 'The same tracking and verification engine, for any business that lives or dies by keeping licenses, certifications, and filings current.',
-    href: '/other-industries',
-  },
-];
-
-export default function Home() {
-  return (
-    <>
-      <Nav />
-      <main>
-        {/* Hero */}
-        <section className="max-w-content mx-auto px-6 pt-20 pb-24 grid md:grid-cols-[1fr_auto] gap-16 items-center">
-          <div>
-            <h1 className="font-display text-5xl md:text-6xl leading-[1.08] text-balance max-w-2xl">
-              Software your team and your regulators can both live with.
-            </h1>
-            <p className="mt-6 text-lg text-ink-soft max-w-xl leading-relaxed">
-              Selko started inside a real healthcare staffing company
-              solving its own compliance problem. It's now a platform for
-              any regulated business that lives or dies by keeping
-              paperwork current, with one record per company and nothing
-              shared between them.
-            </p>
-          </div>
-          <div className="hidden md:flex justify-center">
-            <Stamp label="Selko" size={172} />
-          </div>
-        </section>
-
-        {/* Origin — the full story lives here once; the vertical pages
-            link back to it rather than repeating it. Same dark-panel
-            convention as the app itself uses for every section. */}
-        <section className="max-w-content mx-auto px-6">
-          <div className="bg-ink rounded-[10px] px-8 py-10 md:px-12 md:py-14 grid md:grid-cols-[220px_1fr] gap-10 md:gap-16">
-            <dl className="space-y-6 font-mono text-sm text-white/70 h-fit">
-              <p className="text-teal-l text-xs uppercase tracking-[.05em] font-semibold mb-2">Why it exists</p>
-              <div>
-                <dt>Built at</dt>
-                <dd className="mt-1 text-white">Metro Mobile Health Care</dd>
-              </div>
-              <div>
-                <dt>Where</dt>
-                <dd className="mt-1 text-white">Tulsa, Oklahoma</dd>
-              </div>
-              <div>
-                <dt>What Metro does</dt>
-                <dd className="mt-1 text-white">Mobile outpatient PT/OT staffing</dd>
-              </div>
-            </dl>
-            <div>
-              <h2 className="font-display text-3xl leading-tight text-balance mb-6 text-white">
-                We built the tool we couldn't find, then kept building it
-                for the agencies asking about it.
-              </h2>
-              <div className="text-white/70 space-y-4 max-w-2xl leading-relaxed">
-                <p>
-                  Metro places physical and occupational therapists with
-                  partner agencies across Oklahoma, and every partner has its
-                  own compliance and credentialing bar to clear before a
-                  clinician can start seeing patients. Clearing it by
-                  spreadsheet meant re-checking license renewals by hand, one
-                  clinician at a time, and hoping nothing quietly went stale
-                  in between.
-                </p>
-                <p>
-                  Selko Cred started as the fix for that at Metro, first —
-                  nothing about it was built to be sold, just to stop that
-                  paperwork from slipping.
-                </p>
-                <p>
-                  Other agencies started asking to use it. Selko is that
-                  platform now: multi-tenant, isolated by company, and
-                  shaped by the actual paperwork of running a therapy
-                  staffing business, rather than generic practice-management
-                  software repurposed for the field.
-                </p>
-                <p>
-                  What it turned out to track — who's credentialed,
-                  verified, and current — was never really specific to
-                  healthcare. Built for that first, the same engine adapts
-                  to any regulated industry that lives or dies by keeping
-                  paperwork current.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Fork — the actual job of this page: get someone to the
-            landing page written for them, rather than one generic pitch
-            trying to speak to both audiences at once. */}
-        <section className="max-w-content mx-auto px-6 py-24">
-          <h2 className="font-display text-3xl mb-10 text-balance max-w-xl">
-            Which is this for?
-          </h2>
-          <ul className="border-t border-line">
-            {paths.map((p) => (
-              <li key={p.name} className="border-b border-line">
-                <Link
-                  href={p.href}
-                  className="flex flex-col sm:flex-row sm:items-baseline gap-3 sm:gap-8 py-7 group hover:bg-paper-alt transition-colors -mx-6 px-6"
-                >
-                  <span className="font-display text-2xl w-64 shrink-0">
-                    {p.name}
-                  </span>
-                  <span className="text-ink-soft flex-1 leading-relaxed">{p.desc}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      </main>
-      <Footer />
-    </>
-  );
-}
+const features=[['Credential tracking','Monitor professional licenses, required documents and expiration reminders.','In internal use'],['Continuing education','Set credit requirements and renewal periods, upload certificates and monitor progress.','In internal use'],['Employee records','Organize personnel information and corrective actions.','Planned'],['Documents & signatures','Create, send, sign and organize documents.','Planned'],['Onboarding','Coordinate new-hire paperwork and required documents.','Planned'],['Employee communication','Connect employees and administrators.','Coming soon'],['Organization management','Track company documents and renewal dates.','Planned'],['Insurance networks','Track payer participation without preparing or submitting applications.','Planned']];
+export default function Home(){const [n,setN]=useState(20);const [annual,setAnnual]=useState(true);const price=Math.max(29,n*(annual?7:8));return <><Nav/><main>
+<section className="max-w-content mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12 items-center"><div><p className="font-mono text-xs uppercase tracking-widest text-ink-soft">Workforce management & compliance</p><h1 className="font-display text-5xl md:text-6xl leading-tight mt-5">Your workforce. Your documents. Your compliance. Connected.</h1><p className="text-lg text-ink-soft mt-6">Simplify employee records, credentials and continuing education with a growing workforce administration platform.</p><div className="flex flex-wrap gap-3 mt-8"><Link href="/demo" className="bg-ink text-white rounded-md px-6 py-3">Request a demo</Link><a href="#platform" className="border border-ink rounded-md px-6 py-3">Explore platform</a></div><p className="text-sm text-ink-soft mt-5">Built by employers. Designed for real-world business.</p></div><div className="bg-white border border-line rounded-xl overflow-hidden shadow-sm"><div className="bg-ink text-white p-5">Workforce overview <span className="text-xs float-right">Illustrative preview</span></div><div className="p-6"><div className="grid grid-cols-3 gap-3">{[['32','Employees'],['5','Due soon'],['3','To review']].map(([v,l])=><div key={l} className="border border-line p-3 rounded"><strong className="text-2xl">{v}</strong><p className="text-xs text-ink-soft">{l}</p></div>)}</div><h2 className="font-semibold mt-6">Credential overview</h2>{[['Professional license','Current'],['CPR certification','Due soon'],['Training certificate','Review']].map(([v,l])=><div key={v} className="flex justify-between border-b border-line py-3 text-sm"><span>{v}</span><span>{l}</span></div>)}<div className="bg-paper p-4 mt-5 rounded"><strong>Continuing education</strong><p className="mt-2">32 of 40 hours completed</p><div className="bg-paper-alt h-2 rounded mt-3"><div className="bg-teal h-2 w-4/5 rounded"/></div><p className="text-xs mt-2">8 hours remaining</p></div></div></div></section>
+<section id="platform" className="bg-white border-y border-line"><div className="max-w-content mx-auto px-6 py-16"><h2 className="font-display text-4xl">Everything surrounding your workforce.</h2><p className="mt-4 text-ink-soft">Keep your payroll. Simplify everything around it.</p><div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-line mt-8">{features.map(([t,d,s])=><article key={t} className="border-r border-b border-line p-6"><p className="text-xs font-mono text-ink-soft">{s}</p><h3 className="font-display text-xl mt-3">{t}</h3><p className="text-sm text-ink-soft mt-3">{d}</p></article>)}</div></div></section>
+<section id="solutions" className="max-w-content mx-auto px-6 py-16"><h2 className="font-display text-3xl">Built for your business.</h2><div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">{['Healthcare & therapy','Dental practices','Home health & home care','Small businesses','Payroll & HR partners','Multi-location organizations'].map(t=><div key={t} className="border border-line bg-white rounded p-5">{t}</div>)}</div></section>
+<section id="about" className="max-w-content mx-auto px-6 py-8"><div className="bg-ink text-white rounded-xl p-8 md:p-12"><p className="font-mono text-xs text-teal-l">OUR STORY · TULSA, OKLAHOMA</p><h2 className="font-display text-4xl mt-4">We built the software we needed ourselves.</h2><p className="mt-5 max-w-3xl leading-relaxed">In early 2026, Selko began inside a working healthcare business to solve the everyday challenges of managing employee credentials and documentation. Today we continue to use it within the business that inspired its creation. Real operational needs guide our development.</p></div></section>
+<section id="pricing" className="max-w-content mx-auto px-6 py-16 grid md:grid-cols-2 gap-10"><div><h2 className="font-display text-4xl">Straightforward pricing.</h2><p className="mt-4 text-ink-soft">Proposed pricing: $8 per active employee monthly or $7 with annual commitment. Proposed $29 minimum. Admin-only accounts included. Enterprise pricing available by inquiry.</p></div><div className="bg-white border border-line rounded-lg p-6"><label htmlFor="count">Active employees</label><input id="count" type="number" min="1" max="100000" value={n} onChange={e=>setN(Math.max(1,Math.min(100000,Math.floor(Number(e.target.value)||1))))} className="block w-full border border-line rounded p-3 mt-2"/><fieldset className="mt-4"><legend>Billing</legend><label className="mr-4"><input type="radio" name="billing" checked={!annual} onChange={()=>setAnnual(false)}/> Monthly</label><label><input type="radio" name="billing" checked={annual} onChange={()=>setAnnual(true)}/> Annual commitment</label></fieldset><div aria-live="polite" className="mt-5"><p className="text-4xl font-semibold">${price.toLocaleString('en-US')} <span className="text-sm">/ month</span></p><p className="mt-2 text-ink-soft">${(price*12).toLocaleString('en-US')} per year</p></div><p className="text-xs mt-4">Estimate only. Final pricing and feature availability subject to confirmation.</p></div></section>
+<section id="partners" className="max-w-content mx-auto px-6 py-12"><h2 className="font-display text-3xl">Grow with Selko360.</h2><p className="mt-4 text-ink-soft">Referral, reseller and distribution opportunities for payroll providers and business service organizations.</p><a className="underline inline-block mt-4" href="mailto:info@selko360.com?subject=Partnership">Contact our team</a></section>
+<section className="max-w-content mx-auto px-6 py-12"><h2 className="font-display text-3xl mb-5">Frequently asked questions</h2>{[['Does Selko replace payroll?','No. Selko complements your existing payroll provider.'],['Does Selko prepare payer applications?','No. Payer application preparation and submission are not offered.'],['Are all modules available?','Credential and continuing education tracking are in internal use. Planned features are subject to release confirmation.']].map(([q,a])=><details key={q} className="border-t border-line py-4"><summary className="cursor-pointer font-semibold">{q}</summary><p className="mt-3 text-ink-soft">{a}</p></details>)}</section>
+<section className="max-w-content mx-auto px-6 py-12 text-center"><h2 className="font-display text-4xl">Less paperwork. More confidence.</h2><Link href="/demo" className="inline-block mt-6 bg-ink text-white px-6 py-3 rounded">Request a demo</Link></section></main><Footer/></>}
