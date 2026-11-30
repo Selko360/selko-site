@@ -27,6 +27,7 @@ const SITE_URL = 'https://selko360.com';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
+  ...(process.env.VERCEL_ENV === 'preview' ? {robots:{index:false,follow:false}} : {}),
   title: {
     default: 'Employee Expiration & Compliance Tracking Software | Selko360',
     template: '%s | Selko',
