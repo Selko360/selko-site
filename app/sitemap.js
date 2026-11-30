@@ -1,11 +1,1 @@
-export default function sitemap() {
-  const base = 'https://selko360.com';
-  const routes = ['', '/healthcare', '/other-industries', '/demo'];
-
-  return routes.map((route) => ({
-    url: `${base}${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: route === '' ? 1 : 0.8,
-  }));
-}
+export default function sitemap(){return ['','/healthcare','/other-industries','/demo','/subscribe'].map(path=>({url:'https://selko360.com'+path}));}
