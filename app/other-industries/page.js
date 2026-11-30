@@ -14,7 +14,7 @@ const roster = [
     name: 'Cred',
     desc: 'License and certification tracking, document verification, compliance monitoring, and regulatory paperwork — generated once, reused everywhere it\u2019s needed.',
     status: 'Live',
-    href: '/demo',
+    href: '/subscribe',
   },
 ];
 
@@ -39,7 +39,7 @@ export default function OtherIndustriesPage() {
             </p>
             <div className="mt-9">
               <Link
-                href="/demo"
+                href="/subscribe"
                 className="font-mono text-xs uppercase tracking-widest bg-ink text-paper rounded-full px-6 py-3 hover:bg-teal transition-colors inline-block"
               >
                 See Selko
@@ -117,7 +117,7 @@ export default function OtherIndustriesPage() {
               </p>
               <div className="mt-8">
                 <Link
-                  href="/demo"
+                  href="/subscribe"
                   className="font-mono text-xs uppercase tracking-widest bg-gold text-ink rounded-full px-6 py-3 hover:bg-teal-l hover:text-ink transition-colors inline-block"
                 >
                   Explore Selko
