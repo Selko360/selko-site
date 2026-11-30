@@ -61,3 +61,34 @@ button:focus-visible {
 .text-balance {
   text-wrap: balance;
 }
+
+/* Modern Selko marketing design */
+body { background:#fff; color:#14233d; }
+.font-display { font-family:var(--font-plex-sans),Arial,sans-serif; font-weight:600; letter-spacing:-.035em; }
+header { position:sticky; top:0; z-index:40; box-shadow:0 1px 8px #14233d08; }
+.modern-home > section:first-child { max-width:none; padding-inline:max(24px,calc((100vw - 1180px)/2)); padding-block:100px; background:#f3f8fc; grid-template-columns:minmax(0,1fr); }
+.modern-home h1 { font-size:clamp(2.65rem,4.3vw,4.4rem); line-height:1.06; color:#10254a; }
+.modern-home h2 { color:#10254a; }
+.modern-home .bg-ink h2 { color:white; }
+.modern-home a.bg-ink, header a.bg-ink { background:#0755a5; font-weight:600; border-radius:8px; }
+.modern-home a.bg-ink:hover,header a.bg-ink:hover { background:#06437f; }
+.modern-home .font-mono { font-family:var(--font-plex-sans),sans-serif; font-weight:600; letter-spacing:.08em; }
+.product-preview { box-shadow:0 24px 60px #10254a20; border-color:#d5e1ed; min-width:0; }
+.product-preview > div:first-child { background:#10254a; font-size:13px; }
+.preview-shell { display:grid; grid-template-columns:112px minmax(0,1fr); }
+.preview-shell aside { background:#f5f8fc; border-right:1px solid #e2e8f0; padding:16px 8px; font-size:11px; color:#52647b; }
+.preview-shell aside strong { display:block; font-size:17px; color:#10254a; margin:0 6px 20px; }
+.preview-shell aside strong span { color:#0d9488; }
+.preview-shell aside div { padding:8px 6px; margin:3px 0; border-radius:5px; }
+.preview-shell aside .selected { background:#e0eefc; color:#0755a5; font-weight:600; }
+.preview-shell > div { padding:16px; }
+.feature-card { border:1px solid #e1e8f0; border-radius:12px; background:white; transition:box-shadow .2s; }
+.feature-card:hover { box-shadow:0 8px 24px #10254a0c; }
+.feature-icon { width:40px; height:40px; display:grid; place-items:center; background:#e6f5f4; color:#087f83; font-size:23px; border-radius:9px; margin-bottom:16px; }
+#platform { background:#fff; border:0; }
+#solutions { background:#f6f9fc; max-width:none; padding-inline:max(24px,calc((100vw - 1180px)/2)); }
+#pricing { border-top:1px solid #e2e8f0; }
+#pricing > div:last-child { box-shadow:0 10px 32px #10254a0b; border-radius:14px; }
+.modern-home section[id] { scroll-margin-top:110px; }
+@media(min-width:1024px){.modern-home > section:first-child{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;}}
+@media(max-width:540px){.modern-home > section:first-child{padding-block:56px;} .preview-shell{grid-template-columns:1fr;} .preview-shell aside{display:none;} .product-preview > div:first-child span{float:none;display:block;} }
