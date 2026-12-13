@@ -6,7 +6,7 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Selko Connect — License & Credential Tracking for Home Health',
   description:
-    'Selko Connect tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, a built-in link to each state board's official license lookup, and a self-service credential portal for staff.',
+    'Selko Connect tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, a built-in link to the official license lookup of each state board, and a self-service credential portal for staff.',
   alternates: { canonical: 'https://selko360.com/cred' },
   openGraph: {
     title: 'Selko Connect — License & Credential Tracking for Home Health',
