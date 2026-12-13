@@ -4,26 +4,26 @@ import Stamp from '@/components/Stamp';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Selko Cred — License & Credential Tracking for Home Health',
+  title: 'Selko Connect — License & Credential Tracking for Home Health',
   description:
-    'Selko Cred tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, multi-state verification, and a self-service credential portal for staff.',
+    'Selko Connect tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, a built-in link to the official license lookup of each state board, and a self-service credential portal for staff.',
   alternates: { canonical: 'https://selko360.com/cred' },
   openGraph: {
-    title: 'Selko Cred — License & Credential Tracking for Home Health',
+    title: 'Selko Connect — License & Credential Tracking for Home Health',
     description:
-      'Stop chasing expired licenses in spreadsheets. Cred verifies and tracks credentials across every discipline, with expiry banners and staff self-service.',
+      'Stop chasing expired licenses in spreadsheets. Selko Connect tracks credentials across every discipline, with expiry banners and staff self-service.',
     url: 'https://selko360.com/cred',
   },
 };
 
 const faqs = [
   {
-    q: 'Which disciplines does Cred track?',
+    q: 'Which disciplines does Selko Connect track?',
     a: 'PT, OT, COTA, PTA, and SLP licenses today, plus any supporting certifications your agency requires — CPR, TB tests, background checks, and state-specific documents.',
   },
   {
-    q: 'Does Cred verify licenses automatically?',
-    a: 'Cred checks license status against state licensing boards and flags mismatches or lapses, so verification is not a manual lookup every renewal cycle.',
+    q: 'Does Selko Connect verify licenses automatically?',
+    a: 'No. Selko Connect does not check licenses with state boards automatically. It gives your administrators a search that opens the official lookup page of the right state board, where they confirm the license and can save a screenshot as a verification record. Selko tracks the expiration date and reminds you before it lapses.',
   },
   {
     q: 'Can staff upload their own documents?',
@@ -57,15 +57,15 @@ export default function CredPage() {
         <section className="max-w-content mx-auto px-6 pt-20 pb-16 grid md:grid-cols-[1fr_auto] gap-12 items-center">
           <div>
             <p className="font-mono text-xs uppercase tracking-widest text-teal mb-6">
-              Selko / Cred
+              Selko Connect
             </p>
             <h1 className="font-display text-5xl leading-[1.05] text-balance">
               Every license, every discipline, one place that's always current.
             </h1>
             <p className="mt-6 text-lg text-ink-soft max-w-xl">
-              Cred replaces the spreadsheet, the shared drive folder, and the
+              Selko Connect replaces the spreadsheet, the shared drive folder, and the
               sticky note on someone's monitor. It tracks who's licensed for
-              what, verifies it against the state, and tells you before a gap
+              what, links you to each state board's official lookup to confirm it, and tells you before a gap
               becomes a survey finding.
             </p>
           </div>
@@ -77,8 +77,8 @@ export default function CredPage() {
         <section className="border-y border-line bg-paper-alt">
           <div className="max-w-content mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
             <Feature
-              title="Multi-state verification"
-              body="Cred checks license status against the issuing state board, across every state your clinicians are licensed in — not just the one where your agency is based."
+              title="State board lookup"
+              body="Search by state to open that state board's official license lookup, confirm the license there, and save the result as a verification record on the staff member's file."
             />
             <Feature
               title="Front-and-back document capture"
@@ -101,7 +101,7 @@ export default function CredPage() {
           <p className="text-ink-soft max-w-2xl">
             If your roster includes PT, OT, COTA, and PTA staff working under
             different state license rules, tracking credentials by hand
-            doesn't scale past a handful of people. Cred was built inside an
+            doesn't scale past a handful of people. Selko Connect was built inside an
             agency running exactly that mix, before it was offered to anyone
             else.
           </p>
@@ -121,21 +121,6 @@ export default function CredPage() {
           </div>
         </section>
 
-        <section className="bg-ink text-paper">
-          <div className="max-w-content mx-auto px-6 py-16 text-center">
-            <h2 className="font-display text-3xl italic text-balance">
-              Pair Cred with Comply for the full compliance picture.
-            </h2>
-            <div className="mt-8">
-              <Link
-                href="/comply"
-                className="font-mono text-xs uppercase tracking-widest border border-paper rounded-full px-6 py-3 hover:bg-paper hover:text-ink transition-colors"
-              >
-                See Comply
-              </Link>
-            </div>
-          </div>
-        </section>
       </main>
       <Footer />
     </>

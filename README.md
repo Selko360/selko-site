@@ -1,6 +1,6 @@
 # selko-site
 
-Public marketing site for Selko — homepage plus `/cred` and `/comply` product
+Public marketing site for Selko — homepage plus the `/cred` product
 pages. Next.js (App Router), Tailwind, no backend/Supabase dependency.
 
 ## Local development
@@ -16,7 +16,7 @@ Visit http://localhost:3000
 
 - `app/page.js` — homepage
 - `app/cred/page.js` — Cred product page (own SEO metadata + FAQ schema)
-- `app/comply/page.js` — Comply product page (own SEO metadata + FAQ schema)
+- `app/_archive/comply/page.js` — Comply product page, kept but NOT routed (underscore folder) and redirected to `/` in `next.config.js`; restore by moving it back to `app/comply/` and removing the redirect
 - `app/layout.js` — fonts, global metadata, Organization schema
 - `app/sitemap.js` — auto-generated sitemap.xml
 - `components/Nav.js`, `components/Footer.js`, `components/Stamp.js`

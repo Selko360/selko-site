@@ -37,9 +37,13 @@ export default function Footer() {
         <div className="font-sans text-sm">
           <p className="text-ink font-semibold mb-3">Legal</p>
           <ul className="space-y-2">
-            <li><Link href="/security">Security</Link></li><li><a href="https://cred.selko360.com/privacy">Privacy policy</a></li>
-            <li><a href="https://cred.selko360.com/terms">Terms of service</a></li>
-            <li><a href="https://cred.selko360.com/privacy#deletion">Data deletion</a></li>
+            <li><Link href="/legal">Legal and policies</Link></li>
+            <li><Link href="/security">Security and trust</Link></li>
+            <li><Link href="/privacy">Privacy policy</Link></li>
+            <li><Link href="/terms">Terms of service</Link></li>
+            <li><Link href="/account-deletion">Account and data deletion</Link></li>
+            <li><Link href="/support">Support</Link></li>
+            <li><Link href="/myselko">MySelko (employees)</Link></li>
           </ul>
         </div>
       </div>
