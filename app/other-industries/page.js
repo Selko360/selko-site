@@ -6,13 +6,13 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Selko — Credential & Compliance Tracking for Regulated Industries',
   description:
-    'Selko tracks who is licensed, verified, and current for any regulated business — license and certification tracking, document verification, compliance monitoring, and regulatory paperwork, generated once and reused everywhere.',
+    'Selko tracks who is licensed and current for any regulated business — license and certification tracking, expiration reminders, document review, and one view of compliance across locations.',
 };
 
 const roster = [
   {
     name: 'Selko Connect',
-    desc: 'License and certification tracking, document verification, compliance monitoring, and regulatory paperwork — generated once, reused everywhere it\u2019s needed.',
+    desc: 'License and certification tracking, expiration reminders, document review, and workforce compliance across locations.',
     status: 'Live',
     href: '/subscribe',
   },
@@ -31,8 +31,8 @@ export default function OtherIndustriesPage() {
             </h1>
             <p className="mt-6 text-lg text-ink-soft max-w-xl leading-relaxed">
               Selko started inside a healthcare staffing company solving its
-              own credentialing problem — tracking who was licensed,
-              verified, and current before compliance ever became a fire
+              own credentialing problem — tracking who was licensed
+              and current before compliance ever became a fire
               drill. The same engine now works for any regulated business
               with the same problem: renewals, certifications, and paperwork
               that can't be allowed to quietly expire.
