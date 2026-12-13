@@ -4,12 +4,12 @@ import Stamp from '@/components/Stamp';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Selko Cred — License & Credential Tracking for Home Health',
+  title: 'Selko Connect — License & Credential Tracking for Home Health',
   description:
-    'Selko Cred tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, multi-state verification, and a self-service credential portal for staff.',
+    'Selko Connect tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, multi-state verification, and a self-service credential portal for staff.',
   alternates: { canonical: 'https://selko360.com/cred' },
   openGraph: {
-    title: 'Selko Cred — License & Credential Tracking for Home Health',
+    title: 'Selko Connect — License & Credential Tracking for Home Health',
     description:
       'Stop chasing expired licenses in spreadsheets. Cred verifies and tracks credentials across every discipline, with expiry banners and staff self-service.',
     url: 'https://selko360.com/cred',

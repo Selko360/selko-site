@@ -48,7 +48,7 @@ export default function OtherIndustriesPage() {
             <p className="mt-6 text-sm text-ink-soft">
               In healthcare?{' '}
               <Link href="/healthcare" className="text-teal hover:underline">
-                See Selko Cred built for home health &amp; outpatient therapy
+                See Selko Connect built for home health &amp; outpatient therapy
               </Link>
               .
             </p>
@@ -112,7 +112,7 @@ export default function OtherIndustriesPage() {
                 See it against your own paperwork, not a slide deck.
               </h2>
               <p className="mt-4 text-white/70 max-w-md">
-                Book 20 minutes to walk through Selko Cred against what your
+                Book 20 minutes to walk through Selko Connect against what your
                 team actually has to keep current.
               </p>
               <div className="mt-8">

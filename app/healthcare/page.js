@@ -6,9 +6,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Selko Cred — Credentialing Software for Home Health & Outpatient Therapy',
+  title: 'Selko Connect — Credentialing Software for Home Health & Outpatient Therapy',
   description:
-    'Selko Cred is credential tracking and verification software built inside a real mobile outpatient therapy staffing company. License tracking, document verification, OIG exclusion monitoring, and payer credentialing forms.',
+    'Selko Connect is credential tracking and verification software built inside a real mobile outpatient therapy staffing company. License tracking, document verification, OIG exclusion monitoring, and payer credentialing forms.',
 };
 
 const roster = [
@@ -125,7 +125,7 @@ export default function HealthcarePage() {
             </h2>
             <p className="text-white/70 max-w-2xl leading-relaxed">
               Clearing it by spreadsheet meant re-checking license renewals
-              by hand, one clinician at a time. Selko Cred started as the fix
+              by hand, one clinician at a time. Selko Connect started as the fix
               for that at Metro, first — nothing about it was built to be
               sold, just to stop paperwork from quietly going stale. Other
               agencies started asking to use it, and Selko is that platform
@@ -142,7 +142,7 @@ export default function HealthcarePage() {
           <div className="rounded-[10px] overflow-hidden border border-line shadow-sm">
             <Lightbox
               src="/screenshots/documents.jpg"
-              alt="Selko Cred's document tracking table, showing license status, verification, and expiration dates for a staff roster"
+              alt="Selko Connect's document tracking table, showing license status, verification, and expiration dates for a staff roster"
               width={1568}
               height={781}
             />
@@ -271,7 +271,7 @@ export default function HealthcarePage() {
                 paperwork each time.
               </h2>
               <p className="mt-4 text-white/70 max-w-md">
-                See what Selko Cred actually does, then book 20 minutes to
+                See what Selko Connect actually does, then book 20 minutes to
                 walk through it against your own staff list.
               </p>
               <div className="mt-8">
