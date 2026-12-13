@@ -121,21 +121,6 @@ export default function CredPage() {
           </div>
         </section>
 
-        <section className="bg-ink text-paper">
-          <div className="max-w-content mx-auto px-6 py-16 text-center">
-            <h2 className="font-display text-3xl italic text-balance">
-              Pair Cred with Comply for the full compliance picture.
-            </h2>
-            <div className="mt-8">
-              <Link
-                href="/comply"
-                className="font-mono text-xs uppercase tracking-widest border border-paper rounded-full px-6 py-3 hover:bg-paper hover:text-ink transition-colors"
-              >
-                See Comply
-              </Link>
-            </div>
-          </div>
-        </section>
       </main>
       <Footer />
     </>

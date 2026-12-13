@@ -25,13 +25,9 @@ export default function HealthcarePage() {
     <>
       <Nav />
       <main>
-        {/* Hero — more confident typographic weight and a real depth
-            treatment (a floating credibility card over a team photo),
-            genuinely inspired by Juan's Certified Credentialing site,
-            but without borrowing its generic marketing-page tells: no
-            eyebrow pill, no arrow-suffixed button, no single-word
-            color-accent buried in the headline. The credibility card
-            states a real, verifiable fact instead of a slogan. */}
+        {/* Hero: typographic weight and a depth treatment (a floating
+            credibility card over a team photo). The credibility card
+            states a verifiable fact instead of a slogan. */}
         <section className="max-w-content mx-auto px-6 pt-20 pb-24 grid md:grid-cols-[1.05fr_1fr] gap-16 items-center">
           <div>
             <h1 className="font-display text-5xl md:text-[3.4rem] leading-[1.05] text-balance max-w-2xl">
