@@ -6,12 +6,12 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Selko Connect — License & Credential Tracking for Home Health',
   description:
-    'Selko Connect tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, multi-state verification, and a self-service credential portal for staff.',
+    'Selko Connect tracks staff licenses and credentials across every discipline — PT, OT, COTA, PTA, SLP — with expiry alerts, a built-in link to each state board's official license lookup, and a self-service credential portal for staff.',
   alternates: { canonical: 'https://selko360.com/cred' },
   openGraph: {
     title: 'Selko Connect — License & Credential Tracking for Home Health',
     description:
-      'Stop chasing expired licenses in spreadsheets. Selko Connect verifies and tracks credentials across every discipline, with expiry banners and staff self-service.',
+      'Stop chasing expired licenses in spreadsheets. Selko Connect tracks credentials across every discipline, with expiry banners and staff self-service.',
     url: 'https://selko360.com/cred',
   },
 };
@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: 'Does Selko Connect verify licenses automatically?',
-    a: 'Selko Connect checks license status against state licensing boards and flags mismatches or lapses, so verification is not a manual lookup every renewal cycle.',
+    a: 'No. Selko Connect does not check licenses with state boards automatically. It gives your administrators a search that opens the official lookup page of the right state board, where they confirm the license and can save a screenshot as a verification record. Selko tracks the expiration date and reminds you before it lapses.',
   },
   {
     q: 'Can staff upload their own documents?',
@@ -65,7 +65,7 @@ export default function CredPage() {
             <p className="mt-6 text-lg text-ink-soft max-w-xl">
               Selko Connect replaces the spreadsheet, the shared drive folder, and the
               sticky note on someone's monitor. It tracks who's licensed for
-              what, verifies it against the state, and tells you before a gap
+              what, links you to each state board's official lookup to confirm it, and tells you before a gap
               becomes a survey finding.
             </p>
           </div>
@@ -77,8 +77,8 @@ export default function CredPage() {
         <section className="border-y border-line bg-paper-alt">
           <div className="max-w-content mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
             <Feature
-              title="Multi-state verification"
-              body="Selko Connect checks license status against the issuing state board, across every state your clinicians are licensed in — not just the one where your agency is based."
+              title="State board lookup"
+              body="Search by state to open that state board's official license lookup, confirm the license there, and save the result as a verification record on the staff member's file."
             />
             <Feature
               title="Front-and-back document capture"

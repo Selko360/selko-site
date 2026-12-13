@@ -59,7 +59,7 @@ export default function HealthcarePage() {
               {[
                 'License & Credential tracking',
                 'OIG exclusion monitoring',
-                'NPI & board verification',
+                'State board lookup links',
                 'Payer credentialing forms',
               ].map((item) => (
                 <li key={item} className="flex items-center gap-2 text-sm text-ink-soft">
@@ -233,7 +233,7 @@ export default function HealthcarePage() {
             <ul className="text-sm text-ink-soft space-y-2 list-disc pl-5">
               <li>Organization profile — Tax ID, NPI, accreditations (ACHC, CHAP, Joint Commission)</li>
               <li>Per-provider CAQH ID, DEA number, board certification</li>
-              <li>License & NPI lookup/verification against public registries</li>
+              <li>State licensing board lookup links, with a place to save the verification record</li>
               <li>Full CAQH-required data: education, employment history, hospital privileges, malpractice claims</li>
               <li>Professional references, with actual verification tracking — not just contact info</li>
               <li>OIG federal exclusion-list screening, NPI + name-matched with confidence scoring</li>
