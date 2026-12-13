@@ -11,19 +11,19 @@ export const metadata = {
   openGraph: {
     title: 'Selko Connect — License & Credential Tracking for Home Health',
     description:
-      'Stop chasing expired licenses in spreadsheets. Cred verifies and tracks credentials across every discipline, with expiry banners and staff self-service.',
+      'Stop chasing expired licenses in spreadsheets. Selko Connect verifies and tracks credentials across every discipline, with expiry banners and staff self-service.',
     url: 'https://selko360.com/cred',
   },
 };
 
 const faqs = [
   {
-    q: 'Which disciplines does Cred track?',
+    q: 'Which disciplines does Selko Connect track?',
     a: 'PT, OT, COTA, PTA, and SLP licenses today, plus any supporting certifications your agency requires — CPR, TB tests, background checks, and state-specific documents.',
   },
   {
-    q: 'Does Cred verify licenses automatically?',
-    a: 'Cred checks license status against state licensing boards and flags mismatches or lapses, so verification is not a manual lookup every renewal cycle.',
+    q: 'Does Selko Connect verify licenses automatically?',
+    a: 'Selko Connect checks license status against state licensing boards and flags mismatches or lapses, so verification is not a manual lookup every renewal cycle.',
   },
   {
     q: 'Can staff upload their own documents?',
@@ -57,13 +57,13 @@ export default function CredPage() {
         <section className="max-w-content mx-auto px-6 pt-20 pb-16 grid md:grid-cols-[1fr_auto] gap-12 items-center">
           <div>
             <p className="font-mono text-xs uppercase tracking-widest text-teal mb-6">
-              Selko / Cred
+              Selko Connect
             </p>
             <h1 className="font-display text-5xl leading-[1.05] text-balance">
               Every license, every discipline, one place that's always current.
             </h1>
             <p className="mt-6 text-lg text-ink-soft max-w-xl">
-              Cred replaces the spreadsheet, the shared drive folder, and the
+              Selko Connect replaces the spreadsheet, the shared drive folder, and the
               sticky note on someone's monitor. It tracks who's licensed for
               what, verifies it against the state, and tells you before a gap
               becomes a survey finding.
@@ -78,7 +78,7 @@ export default function CredPage() {
           <div className="max-w-content mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
             <Feature
               title="Multi-state verification"
-              body="Cred checks license status against the issuing state board, across every state your clinicians are licensed in — not just the one where your agency is based."
+              body="Selko Connect checks license status against the issuing state board, across every state your clinicians are licensed in — not just the one where your agency is based."
             />
             <Feature
               title="Front-and-back document capture"
@@ -101,7 +101,7 @@ export default function CredPage() {
           <p className="text-ink-soft max-w-2xl">
             If your roster includes PT, OT, COTA, and PTA staff working under
             different state license rules, tracking credentials by hand
-            doesn't scale past a handful of people. Cred was built inside an
+            doesn't scale past a handful of people. Selko Connect was built inside an
             agency running exactly that mix, before it was offered to anyone
             else.
           </p>

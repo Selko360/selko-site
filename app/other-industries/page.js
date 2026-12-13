@@ -11,7 +11,7 @@ export const metadata = {
 
 const roster = [
   {
-    name: 'Cred',
+    name: 'Selko Connect',
     desc: 'License and certification tracking, document verification, compliance monitoring, and regulatory paperwork — generated once, reused everywhere it\u2019s needed.',
     status: 'Live',
     href: '/subscribe',
