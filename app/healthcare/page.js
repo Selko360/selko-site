@@ -8,13 +8,13 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Selko Connect — Credentialing Software for Home Health & Outpatient Therapy',
   description:
-    'Selko Connect is credential tracking and verification software built inside a real mobile outpatient therapy staffing company. License tracking, document verification, OIG exclusion monitoring, and payer credentialing forms.',
+    'Selko Connect is credential tracking and verification software built inside a real mobile outpatient therapy staffing company. License tracking, expiration reminders, document review, continuing education tracking, and OIG exclusion screening.',
 };
 
 const roster = [
   {
     name: 'Selko Connect',
-    desc: 'License and credential tracking, document verification, OIG exclusion monitoring, and payer credentialing forms.',
+    desc: 'License and credential tracking, expiration management, document review, continuing education tracking, and workforce compliance.',
     status: 'Live',
     href: '/subscribe',
   },
@@ -60,7 +60,7 @@ export default function HealthcarePage() {
                 'License & Credential tracking',
                 'OIG exclusion monitoring',
                 'State board lookup links',
-                'Payer credentialing forms',
+                'Continuing education tracking',
               ].map((item) => (
                 <li key={item} className="flex items-center gap-2 text-sm text-ink-soft">
                   <span className="text-teal font-mono">✓</span>
@@ -179,87 +179,26 @@ export default function HealthcarePage() {
           </ul>
         </section>
 
-        {/* Plans — Document Tracking is the required foundation, with a
-            Standard/Pro feature split; Credentialing and HR Onboarding are
-            each single-tier add-ons on top of it — buy them, get every
-            feature, no further split within them. */}
+        {/* Supported functionality and pricing pointer. The old plan table, the
+            credentialing add-on and the payer, CAQH and reference claims were
+            removed Dec 12, 2026 (owner decision): those are not offered. */}
         <section className="max-w-content mx-auto px-6 pb-24">
           <h2 className="font-display text-3xl mb-3 text-balance max-w-xl">
-            One foundation, add what you need.
+            What Selko Connect does today.
           </h2>
-          <p className="text-ink-soft mb-10 max-w-2xl leading-relaxed">
-            Document Tracking is the required foundation. Credentialing and
-            HR Onboarding are add-ons on top of it — each a single price,
-            every feature included once you have it. <strong className="text-ink">20% off everything</strong> when
-            you use all three together.
+          <p className="text-ink-soft mb-8 max-w-2xl leading-relaxed">
+            One plan, priced per active tracked employee, with free
+            administrator accounts. See the current price on the{' '}
+            <Link href="/#pricing" className="underline">pricing section of the home page</Link>.
           </p>
-
-          <div>
-            <h3 className="font-mono text-xs uppercase tracking-[.05em] text-teal mb-1">Document Tracking (required foundation)</h3>
-            <p className="font-display text-2xl mb-4">Standard $49/mo &nbsp;·&nbsp; Pro $99/mo</p>
-            <table className="w-full text-sm border-t border-line max-w-2xl">
-              <tbody>
-                {[
-                  ['Upload, verify, track staff documents', true, true],
-                  ['Overview stats, Expiration Tracker', true, true],
-                  ['Automated staff/admin expiry reminders (30-day, 7-day, expired-weekly)', true, true],
-                  ['Custom reminders (any message, any staff member, repeating)', true, true],
-                  ['Pro-tier pre-built document types', false, true],
-                  ['Customize or duplicate a built-in document type', false, true],
-                  ['Agency/Partner Portal access', false, true],
-                  ['Detailed Missing Docs report, bulk download, custom branding', false, true],
-                ].map(([feature, std, pro]) => (
-                  <tr key={feature} className="border-b border-line">
-                    <td className="py-3 pr-4 text-ink-soft">{feature}</td>
-                    <td className="py-3 text-center w-16 font-mono text-xs">{std ? <span className="text-teal">✓</span> : '—'}</td>
-                    <td className="py-3 text-center w-16 font-mono text-xs">{pro ? <span className="text-teal">✓</span> : '—'}</td>
-                  </tr>
-                ))}
-                <tr>
-                  <td></td>
-                  <td className="pt-2 text-center font-mono text-xs text-ink-soft">Std</td>
-                  <td className="pt-2 text-center font-mono text-xs text-ink-soft">Pro</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div className="mt-14 pt-10 border-t border-line max-w-2xl">
-            <h3 className="font-mono text-xs uppercase tracking-[.05em] text-teal mb-1">+ Credentialing add-on</h3>
-            <p className="font-display text-2xl mb-4">+$49/mo</p>
-            <p className="text-ink-soft leading-relaxed mb-3">
-              Everything below is included once you add Credentialing — no further tiers to pick between.
-            </p>
-            <ul className="text-sm text-ink-soft space-y-2 list-disc pl-5">
-              <li>Organization profile — Tax ID, NPI, accreditations (ACHC, CHAP, Joint Commission)</li>
-              <li>Per-provider CAQH ID, DEA number, board certification</li>
-              <li>State licensing board lookup links, with a place to save the verification record</li>
-              <li>Full CAQH-required data: education, employment history, hospital privileges, malpractice claims</li>
-              <li>Professional references, with actual verification tracking — not just contact info</li>
-              <li>OIG federal exclusion-list screening, NPI + name-matched with confidence scoring</li>
-              <li>Upload a payer's blank form once, map fields, auto-generate filled copies per provider</li>
-              <li>Clinician self-service document upload</li>
-            </ul>
-          </div>
-
-          <div className="mt-14 pt-10 border-t border-line max-w-2xl">
-            <h3 className="font-mono text-xs uppercase tracking-[.05em] text-teal mb-1">+ HR Onboarding add-on</h3>
-            <p className="font-display text-2xl mb-4">+$49/mo</p>
-            <ul className="text-sm text-ink-soft space-y-2 list-disc pl-5">
-              <li>I-9, W-4, background check authorization, custom company policy documents</li>
-              <li>Segregated storage (I-9 compliance requirement)</li>
-              <li>Staff self-service onboarding portal — new hire fills their own Section 1, agency completes the rest</li>
-              <li>Encrypted SSN storage, same audit pattern as Credentialing</li>
-            </ul>
-          </div>
-
-          <div className="mt-14 pt-10 border-t border-line max-w-2xl">
-            <p className="text-ink-soft leading-relaxed">
-              <strong className="text-ink">Real-world example:</strong> a 15-person
-              clinic on Standard + Credentialing pays about <strong className="text-ink">$98/mo combined</strong> —
-              roughly $6.50 per provider, per month.
-            </p>
-          </div>
+          <ul className="text-sm text-ink-soft space-y-2 list-disc pl-5 max-w-2xl">
+            <li>Credential tracking: licenses, certifications and required documents for every staff member, with proof on file</li>
+            <li>Expiration management: an expiration tracker and automatic reminders before anything lapses, plus custom reminders</li>
+            <li>Document review: staff upload, an administrator reviews and approves, with the review recorded</li>
+            <li>Continuing education tracking</li>
+            <li>Workforce compliance: one view across locations, missing-document reports and OIG exclusion screening</li>
+            <li>State board lookup links, with a place to save the verification record</li>
+          </ul>
         </section>
 
         {/* CTA */}
