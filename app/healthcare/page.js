@@ -193,14 +193,11 @@ export default function HealthcarePage() {
           </h2>
           <p className="text-ink-soft mb-10 max-w-2xl leading-relaxed">
             Document Tracking is the required foundation. Credentialing and
-            HR Onboarding are add-ons on top of it — each a single price,
-            every feature included once you have it. <strong className="text-ink">20% off everything</strong> when
-            you use all three together.
+            HR Onboarding are optional add-ons.
           </p>
 
           <div>
             <h3 className="font-mono text-xs uppercase tracking-[.05em] text-teal mb-1">Document Tracking (required foundation)</h3>
-            <p className="font-display text-2xl mb-4">Standard $49/mo &nbsp;·&nbsp; Pro $99/mo</p>
             <table className="w-full text-sm border-t border-line max-w-2xl">
               <tbody>
                 {[
@@ -230,7 +227,6 @@ export default function HealthcarePage() {
 
           <div className="mt-14 pt-10 border-t border-line max-w-2xl">
             <h3 className="font-mono text-xs uppercase tracking-[.05em] text-teal mb-1">+ Credentialing add-on</h3>
-            <p className="font-display text-2xl mb-4">+$49/mo</p>
             <p className="text-ink-soft leading-relaxed mb-3">
               Everything below is included once you add Credentialing — no further tiers to pick between.
             </p>
@@ -248,7 +244,6 @@ export default function HealthcarePage() {
 
           <div className="mt-14 pt-10 border-t border-line max-w-2xl">
             <h3 className="font-mono text-xs uppercase tracking-[.05em] text-teal mb-1">+ HR Onboarding add-on</h3>
-            <p className="font-display text-2xl mb-4">+$49/mo</p>
             <ul className="text-sm text-ink-soft space-y-2 list-disc pl-5">
               <li>I-9, W-4, background check authorization, custom company policy documents</li>
               <li>Segregated storage (I-9 compliance requirement)</li>
@@ -259,9 +254,7 @@ export default function HealthcarePage() {
 
           <div className="mt-14 pt-10 border-t border-line max-w-2xl">
             <p className="text-ink-soft leading-relaxed">
-              <strong className="text-ink">Real-world example:</strong> a 15-person
-              clinic on Standard + Credentialing pays about <strong className="text-ink">$98/mo combined</strong> —
-              roughly $6.50 per provider, per month.
+              <Link href="/#pricing" className="text-teal underline">Discuss pricing for your organization</Link>
             </p>
           </div>
         </section>
