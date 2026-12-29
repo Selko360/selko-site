@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Nav from '@/components/Nav';
 import ProductPreview from '@/components/ProductPreview';
 import Footer from '@/components/Footer';
@@ -15,7 +16,24 @@ export default function Home(){return <><Nav/><main className="modern-home launc
     <Link href="/subscribe?interest=integration" className="inline-block mt-6 rounded-md bg-ink text-white px-6 py-3">Tell us about your HR system</Link>
   </div>
 </section>
-<section id="about" className="max-w-content mx-auto px-6 py-8"><div className="bg-ink text-white rounded-xl p-8 md:p-12"><p className="font-mono text-xs text-teal-l">OUR STORY · TULSA, OKLAHOMA</p><h2 className="font-display text-4xl mt-4">We built the software we needed ourselves.</h2><p className="mt-5 max-w-3xl leading-relaxed">In early 2026, Selko began inside a working healthcare business to solve the everyday challenges of managing employee credentials and documentation. Today we continue to use it within the business that inspired its creation. Real operational needs guide our development.</p></div></section>
+<section id="about" aria-labelledby="founder-title" className="max-w-content mx-auto px-6 py-8">
+  <div className="bg-ink text-white rounded-xl p-6 md:p-12 grid md:grid-cols-3 items-center gap-8 md:gap-12">
+    <figure className="w-full max-w-xs mx-auto">
+      <Image src="/stephen-mace.jpg" width={620} height={780} sizes="(max-width: 767px) 80vw, 320px" className="w-full h-auto rounded-xl" alt="Stephen Mace in a Metro Mobile Health Care polo" />
+      <figcaption className="mt-4">
+        <p className="font-semibold text-lg">Stephen Mace, DPT</p>
+        <p className="text-sm text-teal-l">Founder, Selko · Tulsa, Oklahoma</p>
+      </figcaption>
+    </figure>
+    <div className="md:col-span-2">
+      <p className="font-mono text-xs text-teal-l tracking-widest">OUR STORY</p>
+      <h2 id="founder-title" className="font-display text-3xl md:text-4xl mt-4">Built by an employer who understood the problem.</h2>
+      <p className="mt-5 leading-relaxed">As a physical therapist and co-owner of Metro Mobile Health Care, Stephen Mace kept coming back to the same questions. Whose license expires next? Did we get the renewal? Where did we file it?</p>
+      <p className="mt-4 leading-relaxed">Stephen built Selko to help his own team answer those questions in one place. Today, Selko helps employers across industries track credentials and gives employees a simpler way to share updated documents.</p>
+      <blockquote className="mt-6 border-l-2 border-current pl-5 font-display text-xl leading-relaxed">“I wanted to build something I would actually want to use as a business owner. Something intuitive, affordable and built around the people doing the work.”</blockquote>
+    </div>
+  </div>
+</section>
 <section id="pricing" aria-labelledby="pricing-title" className="max-w-content mx-auto px-6 py-16">
   <div className="bg-white border border-line rounded-xl p-8 md:p-12">
     <h2 id="pricing-title" className="font-display text-4xl">Pricing for your team</h2>
