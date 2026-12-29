@@ -21,7 +21,7 @@ export default function HealthcarePage() {
             <Link href="/subscribe" className="inline-block mt-6 bg-ink text-white rounded-md px-6 py-3">Request early access</Link>
           </div>
           <figure>
-            <Image src="/team-photo.jpg" alt="The Metro Mobile Health Care team" width={1200} height={900} className="w-full rounded-xl" />
+            <Image src="/team-photo.jpg" alt="The Metro Mobile Health Care team" width={1200} height={900} sizes="(max-width: 767px) 100vw, 560px" className="w-full rounded-xl" />
             <figcaption className="text-sm text-ink-soft mt-3">Selko began inside a healthcare business in Tulsa, Oklahoma.</figcaption>
           </figure>
         </section>
