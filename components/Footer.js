@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="font-sans text-sm">
           <p className="text-ink font-semibold mb-3">Product</p>
           <ul className="space-y-2">
-            <li><Link href="/#platform">Platform</Link></li><li><Link href="/solutions">Solutions</Link></li><li><Link href="/industries">Industries</Link></li><li><Link href="/resources">Resources</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Get started</Link></li>
+            <li><Link href="/#platform">Platform</Link></li><li><Link href="/solutions">Solutions</Link></li><li><Link href="/industries">Industries</Link></li><li><Link href="/resources">Resources</Link></li><li><Link href="/#integrations">Integrations</Link></li><li><Link href="/#pricing">Pricing</Link></li><li><Link href="/subscribe">Request early access</Link></li>
           </ul>
         </div>
         <div className="font-sans text-sm">
@@ -37,9 +37,9 @@ export default function Footer() {
         <div className="font-sans text-sm">
           <p className="text-ink font-semibold mb-3">Legal</p>
           <ul className="space-y-2">
-            <li><Link href="/security">Security</Link></li><li><a href="https://cred.selko360.com/privacy">Privacy policy</a></li>
-            <li><a href="https://cred.selko360.com/terms">Terms of service</a></li>
-            <li><a href="https://cred.selko360.com/privacy#deletion">Data deletion</a></li>
+            <li><Link href="/security">Security</Link></li><li><a href="https://connect.selko360.com/privacy">Privacy policy</a></li>
+            <li><a href="https://connect.selko360.com/terms">Terms of service</a></li>
+            <li><a href="https://connect.selko360.com/privacy#deletion">Data deletion</a></li>
           </ul>
         </div>
       </div>

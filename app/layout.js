@@ -10,12 +10,12 @@ export const metadata = {
     template: '%s | Selko',
   },
   description:
-    'Track employee licenses, certifications, documents and renewal deadlines with Selko360. Automated reminders, continuing education tracking and free admin-only accounts.',
+    'Track employee licenses, certifications, documents and renewal deadlines with Selko360. Explore Selko Connect and request early access.',
   
   openGraph: {
     title: 'Employee Expiration & Compliance Tracking Software | Selko360',
     description:
-      'Built by employers to simplify workforce documentation, credential tracking and continuing education.',
+      'See upcoming renewals, missing documents and employee credentials across locations. Explore Selko Connect and request early access.',
     url: SITE_URL,
     siteName: 'Selko360',
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Employee Expiration & Compliance Tracking Software | Selko360',
     description:
-      'Built by employers to simplify workforce documentation, credential tracking and continuing education.',
+      'See upcoming renewals, missing documents and employee credentials across locations. Explore Selko Connect and request early access.',
   },
 
 };
